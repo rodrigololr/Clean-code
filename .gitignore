@@ -1,2 +1,4 @@
 anotacoes.txt
 docs/
+.ruff_cache/
+.gitkeep

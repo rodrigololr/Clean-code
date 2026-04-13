@@ -9,6 +9,26 @@ Estrutura
 - Dentro de cada capítulo existem duas subpastas:
   - `licoes/` — arquivos Markdown (.md) com os aprendizados e resumos
   - `exemplos/` — exemplos em Python (.py), adaptados para um estilo idiomático
+- Quando um capítulo for mais conceitual, a pasta `exemplos/` pode conter apenas placeholder.
+
+Mapa canônico de capítulos (1–17)
+- `cap1_codigo_limpo`
+- `cap2_nomes_significativos`
+- `cap3_funcoes`
+- `cap4_comentarios`
+- `cap5_formatacao`
+- `cap6_objetos_e_estruturas`
+- `cap7_tratamento_erros`
+- `cap8_limites`
+- `cap9_testes_unitarios`
+- `cap10_classes`
+- `cap11_sistemas`
+- `cap12_design_emergente`
+- `cap13_concorrencia`
+- `cap14_refinamento`
+- `cap15_estudo_de_caso_1`
+- `cap16_refatorando_serialdate`
+- `cap17_odores_heuristicas`
 
 Convenções
 - Idioma: português (pt-BR).
