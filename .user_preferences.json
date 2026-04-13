@@ -1,0 +1,52 @@
+{
+  "version": "1.1",
+  "preferences": {
+    "no_docs_requested": true,
+    "allow_docs_for_workflow": true,
+    "examples": {
+      "only_py_files": true,
+      "only_final_code": true,
+      "no_before_after": true
+    },
+    "licoes": {
+      "bullets_min": 4,
+      "bullets_max": 8,
+      "header": "Aprendizados rápidos",
+      "section_name": "Resumo",
+      "optional_topics_limit": 2
+    },
+    "chapter_specific": {
+      "cap1_codigo_limpo": {
+        "conceptual_only": true,
+        "examples": "none_unless_requested"
+      },
+      "cap2_nomes_significativos": {
+        "examples": "py_files_allowed",
+        "licoes_format": "bullets_plus_summary"
+      },
+      "cap3_funcoes": {
+        "examples_allowed": true,
+        "examples_only_py": true,
+        "licoes_required": true
+      },
+      "cap4_comentarios": {
+        "examples_allowed": true,
+        "licoes_required": true
+      },
+      "cap5_formatacao": {
+        "examples_allowed": true,
+        "licoes_required": true
+      }
+    },
+    "python_style": {
+      "format": "PEP8",
+      "type_hints": "preferred",
+      "docstrings": "required"
+    }
+  },
+  "last_action": "plan to create cap3_cap4_cap5 examples and licoes",
+  "chapters_to_create": ["cap3_funcoes", "cap4_comentarios", "cap5_formatacao"],
+  "create_commits_per_chapter": true,
+  "commit_branch_prefix": "feat/chapters/",
+  "licoes_mandatory_sections": ["Aprendizados rápidos", "Resumo"]
+}
